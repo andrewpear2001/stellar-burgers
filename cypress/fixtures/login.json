@@ -1,0 +1,9 @@
+{
+  "success": true,
+  "accessToken": "fake_access-token",
+  "refreshToken": "fake_refresh-token",
+  "user": {
+    "email": "test@test.рф",
+    "name": "Тест Тестов"
+  }
+}
